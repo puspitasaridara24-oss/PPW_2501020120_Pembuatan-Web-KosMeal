@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>KosMeal - Temukan Ide Masakanmu</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="Tailwind.CSS">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <h2 class="logo">🥑 KosMeal<span>.</span></h2>
+
+        <div class="menu">
+            <a href="#beranda">Beranda</a>
+            <a href="#cari">Cari Resep</a>
+            <a href="#tentang">Tentang Kami</a>
+        </div>
+
+        <a href="#cari" class="nav-button">Mulai Masak ↗</a>
+    </nav>
+
+    <!-- UNTUK BERANDA -->
+    <header id="beranda">
+        <div class="hero-text">
+            <span class="label">🍃 TEMAN MASAK ANAK KOS</span>
+
+            <h1>
+                Bahan Sederhana,<br>
+                Jadi <span>Masakan Istimewa.</span>
+            </h1>
+
+            <p>
+                Bingung mau masak apa hari ini?
+                Masukkan bahan yang kamu punya dan temukan
+                inspirasi masakan praktis tanpa ribet!
+            </p>
+
+            <a href="#cari" class="hero-button">
+                Temukan Resep <span>→</span>
+            </a>
+
+            <div class="hero-info">
+                <span>✓ Mudah dibuat</span>
+                <span>✓ Bahan sederhana</span>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img
+                src="https://images.unsplash.com/photo-1547592180-85f173990554?w=800"
+                alt="Makanan sehat"
+            >
+        </div>
+    </header>
+
+    <!-- UNTUK PENCARIAN RESEP -->
+    <section id="cari">
+        <span class="label">RESEP SESUAI BAHANMU</span>
+
+        <h2>Ada Bahan Apa Hari Ini?</h2>
+
+        <p>
+            Jangan biarkan bahan di dapur terbuang.
+            Yuk, olah jadi makanan enak!
+        </p>
+
+        <div class="search-box">
+            <span>🔍</span>
+
+            <input
+                type="text"
+                id="bahan"
+                placeholder="Contoh: telur, nasi, ayam..."
+            >
+
+            <button onclick="cariResep()">Cari Resep →</button>
+        </div>
+
+        <div id="hasil"></div>
+    </section>
+
+    <!-- UNTUK TENTANG KAMI -->
+    <section id="tentang">
+        <div class="about-icon">🥗</div>
+
+        <span class="label">KENALAN DENGAN KOSMEAL</span>
+
+        <h2>Masak Enak Tidak Harus Mahal!</h2>
+
+        <p>
+            KosMeal hadir untuk membantu anak kos menemukan ide
+            masakan dari bahan yang tersedia. Dengan pencarian resep
+            yang praktis, kamu bisa mendapatkan inspirasi menu
+            tanpa harus bingung memikirkan mau masak apa.
+        </p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2>🥑 KosMeal.</h2>
+
+        <p>Temukan ide masakan dari bahan yang kamu punya.</p>
+
+        <small>© 2026 KosMeal. All Rights Reserved.</small>
+    </footer>
+
+    
+    <script src="KosMeal.JS"></script>
+
+</body>
+</html>
